@@ -1,0 +1,27 @@
+{
+  "name": "multisource-workbench-web",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Vue 3 workbench for the multi-source record-linkage demo",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "pinia": "^2.3.1",
+    "vue": "^3.5.0",
+    "vue-router": "^4.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "typescript": "~5.7.2",
+    "vite": "^6.4.0",
+    "vue-tsc": "2.2.0"
+  }
+}

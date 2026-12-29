@@ -1,0 +1,25 @@
+:root {
+  --bg: #f1efe8;
+  --paper: #fdfcf8;
+  --paper-2: #f7f5ee;
+  --ink: #17231f;
+  --ink-soft: #3e4f48;
+  --muted: #718078;
+  --line: #e0dcd0;
+  --line-strong: #cbc6b8;
+  --brand: #0e5c4e;
+  --brand-deep: #0a3b32;
+  --brand-soft: #e4efe9;
+  --accent: #c26a3c;
+  --high: #0f684c;
+  --high-bg: #e4f2ea;
+  --review: #946111;
+  --review-bg: #f8eed8;
+  --low: #9a3f3f;
+  --low-bg: #f8e7e5;
+  --shadow: 0 18px 48px rgba(23, 35, 31, 0.06);
+  --radius: 16px;
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Source Han Sans SC", sans-serif;
+  --font-serif: "Songti SC", "Noto Serif SC", "STSong", "SimSun", serif;
+  --font-mono: "SFMono-Regular", "Cascadia Code", Consolas, "Liberation Mono", monospace;
+}
